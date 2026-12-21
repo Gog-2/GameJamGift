@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b83328a70da7ac64dabab18558effd5e, type: 3}
+  m_Name: Girl_CatGirl
+  m_EditorClassIdentifier: GameJamGift.GameLoop::Script.GameLoop.Configs.GirlConfigSO
+  _girlId: catgirl
+  _displayName: "\u041C\u0438\u044F"
+  _iconSprite: {fileID: 21300000, guid: 5751b39ac2053d849bd772fafb7857a9, type: 3}
+  _characterSprite: {fileID: 1718387542394655981, guid: ea95698cda0a8774aaaee1ab940f3dad, type: 3}
+  _dateLocation: 4
+  _positiveThresholdRatio: 0.75
+  _maxPoints: 30
+  _giftReactionsCsv: {fileID: 4900000, guid: 49d154c6ebc445341a400994db79d4a0, type: 3}
+  _initialDialogues:
+  - {fileID: 4900000, guid: fef49eea4c8a5984eaae9681efb57b28, type: 3}
+  _neutralDialogues:
+  - {fileID: 4900000, guid: de3a5b957bfdca541a2ca87ae82ef11b, type: 3}
+  - {fileID: 4900000, guid: d25f6852512930043b6648fc280d5e21, type: 3}
+  - {fileID: 4900000, guid: 410eb539846f6a4468a2e0e6354ab176, type: 3}
+  _positiveDialogues:
+  - {fileID: 4900000, guid: 76bfd90881b25ff4d8200ae06557d051, type: 3}
+  - {fileID: 4900000, guid: 971b4eb42698e1b42a00886c585fa2a6, type: 3}

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7db2f2825172ba34eb50677e913e4f21, type: 3}
+  m_Name: GameRulesConfig
+  m_EditorClassIdentifier: GameJamGift.GameLoop::Script.GameLoop.Configs.GameRulesConfigSO
+  _maxDays: 7
+  _startingMoney: 100
+  _defaultShiftDurationSeconds: 30
+  _defaultBaseRewardPerItem: 10
+  _defaultConveyorSpeedMultiplier: 1
+  _defaultSpawnIntervalSeconds: 1.5
+  _dailyNews:
+  - {fileID: 11400000, guid: 3f19608207a962143999563d57931d6b, type: 2}
+  - {fileID: 11400000, guid: d4df54fefd4c16e4298858f8f83fff48, type: 2}
+  - {fileID: 11400000, guid: 1c011f4a67828e047b9439d237d8a578, type: 2}
+  - {fileID: 11400000, guid: e30b8290f5565184eb71e27e4e7a75e4, type: 2}
+  - {fileID: 11400000, guid: 292d75efd246b364aa38aadc5f26c08d, type: 2}
+  - {fileID: 11400000, guid: 31aed9b80e5000e488c2cc5039bc008f, type: 2}
+  - {fileID: 11400000, guid: b384f399840771544b63daabe8c24ee1, type: 2}

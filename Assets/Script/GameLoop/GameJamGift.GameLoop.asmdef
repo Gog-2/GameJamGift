@@ -1,0 +1,17 @@
+{
+  "name": "GameJamGift.GameLoop",
+  "rootNamespace": "Script.GameLoop",
+  "references": [
+    "GameJamGift.Inventory",
+    "UniTask"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

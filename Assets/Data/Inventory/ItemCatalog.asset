@@ -13,4 +13,10 @@ MonoBehaviour:
   m_Name: ItemCatalog
   m_EditorClassIdentifier: GameJamGift.Inventory::Script.Player.Inventory.Configs.ItemCatalogSO
   _items:
-  - {fileID: 11400000, guid: fe054b05f8f6fb248a1c1c815710fbd1, type: 2}
+  - {fileID: 11400000, guid: 92b06b7c8cb83d74fa5da16adbf01de8, type: 2}
+  - {fileID: 11400000, guid: 9c0cfc4e819078a46b614eaddddb05e8, type: 2}
+  - {fileID: 11400000, guid: 9325effba748b4f419e7a681d22904f6, type: 2}
+  - {fileID: 11400000, guid: b3b0582512abbd5469c282f3694bfff9, type: 2}
+  - {fileID: 11400000, guid: 3fb844e624bb61246b8fc1b9a4bafd44, type: 2}
+  - {fileID: 11400000, guid: 392ebe37646d450983e8f172b7f61b4a, type: 2}
+  - {fileID: 11400000, guid: 165ca84f436340b1856541e4f745e647, type: 2}
