@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b83328a70da7ac64dabab18558effd5e, type: 3}
+  m_Name: Girl_Angel
+  m_EditorClassIdentifier: GameJamGift.GameLoop::Script.GameLoop.Configs.GirlConfigSO
+  _girlId: angel
+  _displayName: "\u041B\u0438\u043B\u0438"
+  _iconSprite: {fileID: 21300000, guid: 865657a2bfaa9d140b597364f9514adf, type: 3}
+  _characterSprite: {fileID: -7435539363885105882, guid: 4b63bd3b8aa1bd841adc59f04fd2df09, type: 3}
+  _dateLocation: 4
+  _positiveThresholdRatio: 0.75
+  _maxPoints: 30
+  _giftReactionsCsv: {fileID: 4900000, guid: 8415c66c6b1bf19409d9f191b0a5f4d0, type: 3}
+  _initialDialogues:
+  - {fileID: 4900000, guid: a9756b7084ceff249bacba876ac68692, type: 3}
+  _neutralDialogues:
+  - {fileID: 4900000, guid: dce7e0501fd759f43be792d0fa2fafd7, type: 3}
+  - {fileID: 4900000, guid: 62ece550b4aa6b34bb64767a0d31bae0, type: 3}
+  - {fileID: 4900000, guid: 25b25fd4eb5848a41b36cfebf0bef5b6, type: 3}
+  _positiveDialogues:
+  - {fileID: 4900000, guid: 87d37a33376f33942b6b954a22202c48, type: 3}
+  - {fileID: 4900000, guid: cebb96cca722fbd4d814237e21fce8ff, type: 3}

@@ -1,0 +1,195 @@
+fileFormatVersion: 2
+guid: 98b15415e12057848b002147f6c57af5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6320729394497978556
+    second: mon_0
+  - first:
+      213: -2252534142650823838
+    second: mon_1
+  - first:
+      213: -4630025257821757312
+    second: mon_2
+  - first:
+      213: 3804503653273369738
+    second: mon_3
+  - first:
+      213: -571988828817588101
+    second: mon_4
+  - first:
+      213: -4687380943735683836
+    second: mon_5
+  - first:
+      213: 5013868535812217976
+    second: mon_6
+  - first:
+      213: 7241283598247624218
+    second: mon_7
+  - first:
+      213: -7274332458389477743
+    second: mon_8
+  - first:
+      213: 930927149017609207
+    second: mon_9
+  - first:
+      213: -8529807278280740387
+    second: mon_10
+  - first:
+      213: -8331127120523815633
+    second: mon_11
+  - first:
+      213: 4384311864581640339
+    second: mon_12
+  - first:
+      213: 2448361168032930530
+    second: mon_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mon_2
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 18
+        width: 514
+        height: 1042
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080a2761f88debfb0800000000000000
+      internalID: -4630025257821757312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 109d9c554d5aeee4d81d482144ebb1c0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mon_0: 6320729394497978556
+      mon_1: -2252534142650823838
+      mon_10: -8529807278280740387
+      mon_11: -8331127120523815633
+      mon_12: 4384311864581640339
+      mon_13: 2448361168032930530
+      mon_2: -4630025257821757312
+      mon_3: 3804503653273369738
+      mon_4: -571988828817588101
+      mon_5: -4687380943735683836
+      mon_6: 5013868535812217976
+      mon_7: 7241283598247624218
+      mon_8: -7274332458389477743
+      mon_9: 930927149017609207
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
