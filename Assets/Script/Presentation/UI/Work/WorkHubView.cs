@@ -5,6 +5,7 @@ using Cysharp.Threading.Tasks;
 using Script.GameLoop.Configs;
 using Script.GameLoop.Ports;
 using Script.GameLoop.Services;
+using Script.Presentation.Audio;
 using Script.Presentation.UI.Phone;
 using TMPro;
 using UnityEngine;
@@ -52,13 +53,15 @@ namespace Script.Presentation.UI.Work
         private readonly List<WorkUpgradeCardView> _spawnedUpgrades = new();
         private IWorkService _workService;
         private IWalletService _walletService;
+        private GameAudioController _audioController;
         private bool _hidePhoneOnExit;
         private bool _listenersBound;
 
-        public void Initialize(IWorkService workService, IWalletService walletService)
+        public void Initialize(IWorkService workService, IWalletService walletService, GameAudioController audioController)
         {
             _workService = workService;
             _walletService = walletService;
+            _audioController = audioController;
             _shiftCardTemplate.gameObject.SetActive(false);
             _upgradeCardTemplate.gameObject.SetActive(false);
         }
@@ -165,8 +168,8 @@ namespace Script.Presentation.UI.Work
                 return;
             }
 
-            _shiftsTabButton.onClick.AddListener(ShowShiftsTab);
-            _upgradesTabButton.onClick.AddListener(ShowUpgradesTab);
+            _shiftsTabButton.onClick.AddListener(OnShiftsTabClicked);
+            _upgradesTabButton.onClick.AddListener(OnUpgradesTabClicked);
             _startShiftButton.onClick.AddListener(HandleStartShiftClicked);
             _backButton.onClick.AddListener(HandleBackClicked);
             _hardwareHomeButton.onClick.AddListener(HandleBackClicked);
@@ -180,12 +183,24 @@ namespace Script.Presentation.UI.Work
                 return;
             }
 
-            _shiftsTabButton.onClick.RemoveListener(ShowShiftsTab);
-            _upgradesTabButton.onClick.RemoveListener(ShowUpgradesTab);
+            _shiftsTabButton.onClick.RemoveListener(OnShiftsTabClicked);
+            _upgradesTabButton.onClick.RemoveListener(OnUpgradesTabClicked);
             _startShiftButton.onClick.RemoveListener(HandleStartShiftClicked);
             _backButton.onClick.RemoveListener(HandleBackClicked);
             _hardwareHomeButton.onClick.RemoveListener(HandleBackClicked);
             _listenersBound = false;
+        }
+
+        private void OnShiftsTabClicked()
+        {
+            _audioController.PlayClick();
+            ShowShiftsTab();
+        }
+
+        private void OnUpgradesTabClicked()
+        {
+            _audioController.PlayClick();
+            ShowUpgradesTab();
         }
 
         private void ShowShiftsTab()
@@ -206,22 +221,26 @@ namespace Script.Presentation.UI.Work
 
         private void HandleShiftSelected(string shiftId)
         {
+            _audioController.PlayClick();
             ShiftSelected?.Invoke(shiftId);
         }
 
         private void HandleUpgradeBuyClicked(string upgradeId)
         {
+            _audioController.PlayClick();
             UpgradeBuyRequested?.Invoke(upgradeId);
         }
 
         private void HandleStartShiftClicked()
         {
+            _audioController.PlayClick();
             _hidePhoneOnExit = true;
             StartShiftRequested?.Invoke();
         }
 
         private void HandleBackClicked()
         {
+            _audioController.PlayClick();
             _hidePhoneOnExit = false;
             BackRequested?.Invoke();
         }

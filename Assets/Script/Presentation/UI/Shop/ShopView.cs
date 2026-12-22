@@ -7,6 +7,7 @@ using Script.GameLoop.Ports;
 using Script.GameLoop.Services;
 using Script.Player.Inventory.Configs;
 using Script.Player.Inventory.Services;
+using Script.Presentation.Audio;
 using Script.Presentation.UI.Phone;
 using TMPro;
 using UnityEngine;
@@ -47,6 +48,7 @@ namespace Script.Presentation.UI.Shop
         private IDayService _dayService;
         private IWalletService _walletService;
         private IInventoryService _inventoryService;
+        private GameAudioController _audioController;
         private string _selectedDetailItemId;
         private bool _listenersBound;
 
@@ -54,12 +56,14 @@ namespace Script.Presentation.UI.Shop
             IShopService shopService,
             IDayService dayService,
             IWalletService walletService,
-            IInventoryService inventoryService)
+            IInventoryService inventoryService,
+            GameAudioController audioController)
         {
             _shopService = shopService;
             _dayService = dayService;
             _walletService = walletService;
             _inventoryService = inventoryService;
+            _audioController = audioController;
             _cardTemplate.gameObject.SetActive(false);
             _detailScreenRoot.SetActive(false);
         }
@@ -185,11 +189,13 @@ namespace Script.Presentation.UI.Shop
 
         private void HandleBuyClicked(string itemId)
         {
+            _audioController.PlayClick();
             BuyRequested?.Invoke(itemId);
         }
 
         private void HandleCardClicked(string itemId)
         {
+            _audioController.PlayClick();
             if (!TryFindItemById(itemId, out ItemConfigSO config))
             {
                 return;
@@ -203,11 +209,13 @@ namespace Script.Presentation.UI.Shop
 
         private void HandleDetailBuyClicked()
         {
+            _audioController.PlayClick();
             BuyRequested?.Invoke(_selectedDetailItemId);
         }
 
         private void HandleDetailBackClicked()
         {
+            _audioController.PlayClick();
             CloseDetail();
         }
 
@@ -290,6 +298,7 @@ namespace Script.Presentation.UI.Shop
 
         private void HandleBackClicked()
         {
+            _audioController.PlayClick();
             BackRequested?.Invoke();
         }
     }

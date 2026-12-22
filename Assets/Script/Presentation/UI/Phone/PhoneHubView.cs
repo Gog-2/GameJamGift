@@ -6,6 +6,7 @@ using Script.GameLoop.Configs;
 using Script.GameLoop.Ports;
 using Script.GameLoop.Services;
 using Script.Player.Inventory.Services;
+using Script.Presentation.Audio;
 using Script.Presentation.UI.Date;
 using TMPro;
 using UnityEngine;
@@ -58,6 +59,7 @@ namespace Script.Presentation.UI.Phone
         private IDayService _dayService;
         private IWalletService _walletService;
         private IRelationshipService _relationshipService;
+        private GameAudioController _audioController;
         private bool _hidePhoneOnExit;
         private bool _listenersBound;
 
@@ -66,11 +68,13 @@ namespace Script.Presentation.UI.Phone
             IWalletService walletService,
             IRelationshipService relationshipService,
             IInventoryService inventoryService,
-            IItemCatalogService catalogService)
+            IItemCatalogService catalogService,
+            GameAudioController audioController)
         {
             _dayService = dayService;
             _walletService = walletService;
             _relationshipService = relationshipService;
+            _audioController = audioController;
             _phoneAnimator.Initialize();
             _phoneInventoryView.Initialize(catalogService, inventoryService);
             _relationshipRowTemplate.gameObject.SetActive(false);
@@ -216,11 +220,11 @@ namespace Script.Presentation.UI.Phone
 
             _shopButton.onClick.AddListener(OnShopClicked);
             _workButton.onClick.AddListener(OnWorkClicked);
-            _dateButton.onClick.AddListener(OpenDateSelect);
-            _homeStatusButton.onClick.AddListener(OpenHomeStatus);
-            _homeStatusBackButton.onClick.AddListener(ShowHomeScreen);
-            _dateSelectBackButton.onClick.AddListener(ShowHomeScreen);
-            _hardwareHomeButton.onClick.AddListener(ShowHomeScreen);
+            _dateButton.onClick.AddListener(OnDateClicked);
+            _homeStatusButton.onClick.AddListener(OnHomeStatusClicked);
+            _homeStatusBackButton.onClick.AddListener(OnHomeClicked);
+            _dateSelectBackButton.onClick.AddListener(OnHomeClicked);
+            _hardwareHomeButton.onClick.AddListener(OnHomeClicked);
             _listenersBound = true;
         }
 
@@ -233,28 +237,49 @@ namespace Script.Presentation.UI.Phone
 
             _shopButton.onClick.RemoveListener(OnShopClicked);
             _workButton.onClick.RemoveListener(OnWorkClicked);
-            _dateButton.onClick.RemoveListener(OpenDateSelect);
-            _homeStatusButton.onClick.RemoveListener(OpenHomeStatus);
-            _homeStatusBackButton.onClick.RemoveListener(ShowHomeScreen);
-            _dateSelectBackButton.onClick.RemoveListener(ShowHomeScreen);
-            _hardwareHomeButton.onClick.RemoveListener(ShowHomeScreen);
+            _dateButton.onClick.RemoveListener(OnDateClicked);
+            _homeStatusButton.onClick.RemoveListener(OnHomeStatusClicked);
+            _homeStatusBackButton.onClick.RemoveListener(OnHomeClicked);
+            _dateSelectBackButton.onClick.RemoveListener(OnHomeClicked);
+            _hardwareHomeButton.onClick.RemoveListener(OnHomeClicked);
             _listenersBound = false;
         }
 
         private void OnShopClicked()
         {
+            _audioController.PlayClick();
             _hidePhoneOnExit = false;
             ShopRequested?.Invoke();
         }
 
         private void OnWorkClicked()
         {
+            _audioController.PlayClick();
             _hidePhoneOnExit = false;
             WorkHubRequested?.Invoke();
         }
 
+        private void OnDateClicked()
+        {
+            _audioController.PlayClick();
+            OpenDateSelect();
+        }
+
+        private void OnHomeStatusClicked()
+        {
+            _audioController.PlayClick();
+            OpenHomeStatus();
+        }
+
+        private void OnHomeClicked()
+        {
+            _audioController.PlayClick();
+            ShowHomeScreen();
+        }
+
         private void HandleDateGirlSelected(string girlId)
         {
+            _audioController.PlayClick();
             _hidePhoneOnExit = true;
             DateGirlSelected?.Invoke(girlId);
         }

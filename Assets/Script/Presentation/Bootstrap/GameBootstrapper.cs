@@ -6,6 +6,7 @@ using Script.GameLoop.States;
 using Script.Player.Inventory;
 using Script.Player.Inventory.Configs;
 using Script.Player.Inventory.Services;
+using Script.Presentation.Audio;
 using Script.Presentation.Background;
 using Script.Presentation.UI.Date;
 using Script.Presentation.UI.DaySummary;
@@ -37,6 +38,7 @@ namespace Script.Presentation.Bootstrap
         [SerializeField] private DialogueBoxView _dialogueBoxView;
         [SerializeField] private DayEndView _dayEndView;
         [SerializeField] private GameOverView _gameOverView;
+        [SerializeField] private GameAudioController _audioController;
 
         private GameLoopStateMachine _stateMachine;
 
@@ -54,9 +56,9 @@ namespace Script.Presentation.Bootstrap
             var dialogueRunner = new CsvDialogueRunner(relationshipService, _dialogueBoxView);
 
             _backgroundView.Initialize();
-            _phoneHubView.Initialize(dayService, walletService, relationshipService, inventoryService, catalogService);
-            _shopView.Initialize(shopService, dayService, walletService, inventoryService);
-            _workHubView.Initialize(workService, walletService);
+            _phoneHubView.Initialize(dayService, walletService, relationshipService, inventoryService, catalogService, _audioController);
+            _shopView.Initialize(shopService, dayService, walletService, inventoryService, _audioController);
+            _workHubView.Initialize(workService, walletService, _audioController);
             _workShiftActivity.Initialize();
             _dateView.Initialize(inventoryService, catalogService, relationshipService);
             _dialogueBoxView.Initialize();
@@ -75,6 +77,8 @@ namespace Script.Presentation.Bootstrap
                 new DayEndState(_stateMachine, _backgroundView, _dayEndView, dayService),
                 new GameOverState(_stateMachine, _backgroundView, _gameOverView, dayService, walletService, workService, relationshipService, inventoryService)
             });
+
+            _audioController.Initialize(_stateMachine);
         }
 
         private void Start()
